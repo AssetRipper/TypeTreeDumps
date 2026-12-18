@@ -109,13 +109,17 @@ check_early_version() {
 }
 
 function check_any_version() {
-	if [ ${1:0:2} = "20" ]
-	then
-	   check_version $1
-	elif [ ${1:0:1} = "5" ]
-	then
-	   check_version $1
+	if [[ $1 == 3.* ]]; then
+		check_early_version "$1"
+	elif [[ $1 != 4.* ]]; then
+		check_version "$1"
+	elif [[ $1 == 4.7.* ]]; then
+		check_version "$1"
+	elif [[ $1 != 4.6.* ]]; then
+		check_early_version "$1"
+	elif [[ $1 == 4.6.0 || $1 == 4.6.1 ]]; then
+		check_early_version "$1"
 	else
-		check_early_version $1
+		check_version "$1"
 	fi
 }
