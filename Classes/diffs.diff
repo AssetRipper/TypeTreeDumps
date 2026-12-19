@@ -233,16 +233,26 @@
 -  "1120": "LightmapSnapshot",
 +  "1120": "LightingDataAsset",
 --- 5.3.8p2
-+++ 5.4.0b22
++++ 5.4.0b7
 @@ -130,0 +131 @@
 +  "187": "Texture2DArray",
 @@ -184,0 +186 @@
 +  "259": "LightProbeProxyVolume",
-@@ -239 +241,3 @@
+@@ -195,0 +198,3 @@
++  "360": "LocationStoreIterator",
++  "361": "BodyLock",
++  "362": "WorldLock",
+@@ -239 +244,3 @@
 -  "1124": "SketchUpImporter"
 +  "1124": "SketchUpImporter",
 +  "1125": "BuildReport",
 +  "1126": "PackedAssets"
+--- 5.4.0b7
++++ 5.4.0b8
+@@ -198,3 +197,0 @@
+-  "360": "LocationStoreIterator",
+-  "361": "BodyLock",
+-  "362": "WorldLock",
 --- 5.4.6f3
 +++ 5.5.0b1
 @@ -46,0 +47 @@

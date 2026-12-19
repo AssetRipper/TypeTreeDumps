@@ -1434,16 +1434,16 @@
 -    Name LightmapSnapshot
 +    Name LightingDataAsset
 --- 5.3.8p2
-+++ 5.4.0b22
++++ 5.4.0b7
 @@ -6 +6 @@
 -    DescendantCount 0
-+    DescendantCount 242
++    DescendantCount 245
 @@ -17 +17 @@
 -    DescendantCount 0
 +    DescendantCount 1
 @@ -28 +28 @@
 -    DescendantCount 0
-+    DescendantCount 106
++    DescendantCount 109
 @@ -39 +39 @@
 -    DescendantCount 0
 +    DescendantCount 5
@@ -1476,7 +1476,7 @@
 +    DescendantCount 1
 @@ -149 +149 @@
 -    DescendantCount 0
-+    DescendantCount 197
++    DescendantCount 200
 @@ -160 +160 @@
 -    DescendantCount 0
 +    DescendantCount 1
@@ -2190,136 +2190,170 @@
 @@ -2129 +2151 @@
 -    DescendantCount 0
 +    DescendantCount 2
-@@ -2140 +2162 @@
+@@ -2134,0 +2157,33 @@
++PersistentTypeID 360
++    Name LocationStoreIterator
++    Namespace 
++    Module 
++    Base Component
++    DescendantCount 1
++    IsAbstract False
++    IsSealed False
++    IsStripped False
++    IsEditorOnly False
++
++PersistentTypeID 361
++    Name BodyLock
++    Namespace 
++    Module 
++    Base Component
++    DescendantCount 1
++    IsAbstract False
++    IsSealed False
++    IsStripped False
++    IsEditorOnly False
++
++PersistentTypeID 362
++    Name WorldLock
++    Namespace 
++    Module 
++    Base Component
++    DescendantCount 1
++    IsAbstract False
++    IsSealed False
++    IsStripped False
++    IsEditorOnly False
++
+@@ -2140 +2195 @@
 -    DescendantCount 0
 +    DescendantCount 1
-@@ -2151 +2173 @@
+@@ -2151 +2206 @@
 -    DescendantCount 0
 +    DescendantCount 1
-@@ -2162 +2184 @@
+@@ -2162 +2217 @@
 -    DescendantCount 0
 +    DescendantCount 23
-@@ -2173 +2195 @@
+@@ -2173 +2228 @@
 -    DescendantCount 0
 +    DescendantCount 1
-@@ -2184 +2206 @@
+@@ -2184 +2239 @@
 -    DescendantCount 0
 +    DescendantCount 1
-@@ -2195 +2217 @@
+@@ -2195 +2250 @@
 -    DescendantCount 0
 +    DescendantCount 1
-@@ -2206 +2228 @@
+@@ -2206 +2261 @@
 -    DescendantCount 0
 +    DescendantCount 1
-@@ -2217 +2239 @@
+@@ -2217 +2272 @@
 -    DescendantCount 0
 +    DescendantCount 1
-@@ -2228 +2250 @@
+@@ -2228 +2283 @@
 -    DescendantCount 0
 +    DescendantCount 1
-@@ -2239 +2261 @@
+@@ -2239 +2294 @@
 -    DescendantCount 0
 +    DescendantCount 1
-@@ -2250 +2272 @@
+@@ -2250 +2305 @@
 -    DescendantCount 0
 +    DescendantCount 1
-@@ -2261 +2283 @@
+@@ -2261 +2316 @@
 -    DescendantCount 0
 +    DescendantCount 1
-@@ -2272 +2294 @@
+@@ -2272 +2327 @@
 -    DescendantCount 0
 +    DescendantCount 2
-@@ -2283 +2305 @@
+@@ -2283 +2338 @@
 -    DescendantCount 0
 +    DescendantCount 1
-@@ -2294 +2316 @@
+@@ -2294 +2349 @@
 -    DescendantCount 0
 +    DescendantCount 1
-@@ -2305 +2327 @@
+@@ -2305 +2360 @@
 -    DescendantCount 0
 +    DescendantCount 1
-@@ -2316 +2338 @@
+@@ -2316 +2371 @@
 -    DescendantCount 0
 +    DescendantCount 1
-@@ -2327 +2349 @@
+@@ -2327 +2382 @@
 -    DescendantCount 0
 +    DescendantCount 1
-@@ -2338 +2360 @@
+@@ -2338 +2393 @@
 -    DescendantCount 0
 +    DescendantCount 1
-@@ -2349 +2371 @@
+@@ -2349 +2404 @@
 -    DescendantCount 0
 +    DescendantCount 1
-@@ -2360 +2382 @@
+@@ -2360 +2415 @@
 -    DescendantCount 0
 +    DescendantCount 4
-@@ -2371 +2393 @@
+@@ -2371 +2426 @@
 -    DescendantCount 0
 +    DescendantCount 1
-@@ -2382 +2404 @@
+@@ -2382 +2437 @@
 -    DescendantCount 0
 +    DescendantCount 1
-@@ -2393 +2415 @@
+@@ -2393 +2448 @@
 -    DescendantCount 0
 +    DescendantCount 1
-@@ -2404 +2426 @@
+@@ -2404 +2459 @@
 -    DescendantCount 0
 +    DescendantCount 1
-@@ -2415 +2437 @@
+@@ -2415 +2470 @@
 -    DescendantCount 0
 +    DescendantCount 1
-@@ -2426 +2448 @@
+@@ -2426 +2481 @@
 -    DescendantCount 0
 +    DescendantCount 1
-@@ -2437 +2459 @@
+@@ -2437 +2492 @@
 -    DescendantCount 0
 +    DescendantCount 1
-@@ -2448 +2470 @@
+@@ -2448 +2503 @@
 -    DescendantCount 0
 +    DescendantCount 1
-@@ -2459 +2481 @@
+@@ -2459 +2514 @@
 -    DescendantCount 0
 +    DescendantCount 1
-@@ -2470 +2492 @@
+@@ -2470 +2525 @@
 -    DescendantCount 0
 +    DescendantCount 1
-@@ -2481 +2503 @@
+@@ -2481 +2536 @@
 -    DescendantCount 0
 +    DescendantCount 1
-@@ -2492 +2514 @@
+@@ -2492 +2547 @@
 -    DescendantCount 0
 +    DescendantCount 1
-@@ -2503 +2525 @@
+@@ -2503 +2558 @@
 -    DescendantCount 0
 +    DescendantCount 1
-@@ -2514 +2536 @@
+@@ -2514 +2569 @@
 -    DescendantCount 0
 +    DescendantCount 1
-@@ -2525 +2547 @@
+@@ -2525 +2580 @@
 -    DescendantCount 0
 +    DescendantCount 1
-@@ -2536 +2558 @@
+@@ -2536 +2591 @@
 -    DescendantCount 0
 +    DescendantCount 1
-@@ -2547 +2569 @@
+@@ -2547 +2602 @@
 -    DescendantCount 0
 +    DescendantCount 1
-@@ -2558 +2580 @@
+@@ -2558 +2613 @@
 -    DescendantCount 0
 +    DescendantCount 1
-@@ -2569 +2591 @@
+@@ -2569 +2624 @@
 -    DescendantCount 0
 +    DescendantCount 3
-@@ -2580 +2602 @@
+@@ -2580 +2635 @@
 -    DescendantCount 0
 +    DescendantCount 1
-@@ -2591 +2613 @@
+@@ -2591 +2646 @@
 -    DescendantCount 0
 +    DescendantCount 1
-@@ -2602 +2624 @@
+@@ -2602 +2657 @@
 -    DescendantCount 0
 +    DescendantCount 1
-@@ -2613 +2635,23 @@
+@@ -2613 +2668,23 @@
 -    DescendantCount 0
 +    DescendantCount 1
 +    IsAbstract False
@@ -2344,6 +2378,51 @@
 +    Module 
 +    Base Object
 +    DescendantCount 1
+--- 5.4.0b7
++++ 5.4.0b8
+@@ -6 +6 @@
+-    DescendantCount 245
++    DescendantCount 242
+@@ -28 +28 @@
+-    DescendantCount 109
++    DescendantCount 106
+@@ -149 +149 @@
+-    DescendantCount 200
++    DescendantCount 197
+@@ -2153,33 +2152,0 @@
+-    IsSealed False
+-    IsStripped False
+-    IsEditorOnly False
+-
+-PersistentTypeID 360
+-    Name LocationStoreIterator
+-    Namespace 
+-    Module 
+-    Base Component
+-    DescendantCount 1
+-    IsAbstract False
+-    IsSealed False
+-    IsStripped False
+-    IsEditorOnly False
+-
+-PersistentTypeID 361
+-    Name BodyLock
+-    Namespace 
+-    Module 
+-    Base Component
+-    DescendantCount 1
+-    IsAbstract False
+-    IsSealed False
+-    IsStripped False
+-    IsEditorOnly False
+-
+-PersistentTypeID 362
+-    Name WorldLock
+-    Namespace 
+-    Module 
+-    Base Component
+-    DescendantCount 1
+-    IsAbstract False
 --- 5.4.6f3
 +++ 5.5.0b1
 @@ -6 +6 @@
