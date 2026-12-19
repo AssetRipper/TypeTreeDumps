@@ -110,7 +110,7 @@
 @@ -158,0 +159 @@
 +  "225": "CanvasGroup",
 --- 4.7.2
-+++ 5.0.0b5
++++ 5.0.0b1
 @@ -15 +14,0 @@
 -  "17": "Pipeline",
 @@ -48 +46,0 @@
@@ -125,20 +125,19 @@
 -  "161": "ClothRenderer",
 @@ -122 +116,0 @@
 -  "163": "SkinnedCloth",
-@@ -141 +135 @@
+@@ -141 +134,0 @@
 -  "194": "NavMesh",
-+  "194": "NavMeshObsolete",
-@@ -144 +138 @@
+@@ -144 +137 @@
 -  "197": "LightProbes",
 +  "197": "LightProbesLegacy",
-@@ -153,0 +148,2 @@
+@@ -153,0 +147,2 @@
 +  "215": "ReflectionProbe",
 +  "218": "Terrain",
-@@ -159,0 +156,3 @@
+@@ -159,0 +155,3 @@
 +  "226": "BillboardAsset",
 +  "227": "BillboardRenderer",
 +  "228": "SpeedTreeWindAsset",
-@@ -166,0 +166,20 @@
+@@ -166,0 +165,20 @@
 +  "237": "BaseVideoTexture",
 +  "238": "NavMeshData",
 +  "240": "AudioMixer",
@@ -159,17 +158,15 @@
 +  "273": "AudioMixerGroup",
 +  "280": "NScreenBridge",
 +  "290": "AssetBundleManifest",
-@@ -196 +215 @@
+@@ -196 +214 @@
 -  "1050": "MonoAssemblyImporter",
 +  "1050": "PluginImporter",
-@@ -199,2 +218,4 @@
+@@ -199,2 +217,2 @@
 -  "1101": "Transition",
 -  "1102": "State",
-+  "1053": "ASTCImporter",
-+  "1054": "KTXImporter",
 +  "1101": "AnimatorStateTransition",
 +  "1102": "AnimatorState",
-@@ -202,2 +223,7 @@
+@@ -202,2 +220,7 @@
 -  "1107": "StateMachine",
 -  "1112": "SubstanceImporter"
 +  "1107": "AnimatorStateMachine",
@@ -179,6 +176,13 @@
 +  "1112": "SubstanceImporter",
 +  "1113": "EnlightenSystemBuildParameters",
 +  "1120": "LightmapSnapshot"
+--- 5.0.0b1
++++ 5.0.0b5
+@@ -134,0 +135 @@
++  "194": "NavMeshObsolete",
+@@ -216,0 +218,2 @@
++  "1053": "ASTCImporter",
++  "1054": "KTXImporter",
 --- 5.0.0b5
 +++ 5.0.0f4
 @@ -138 +137,0 @@
