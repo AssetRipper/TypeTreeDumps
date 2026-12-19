@@ -110,7 +110,7 @@
 @@ -158,0 +159 @@
 +  "225": "CanvasGroup",
 --- 4.7.2
-+++ 5.0.0f4
++++ 5.0.0b5
 @@ -15 +14,0 @@
 -  "17": "Pipeline",
 @@ -48 +46,0 @@
@@ -128,10 +128,9 @@
 @@ -141 +135 @@
 -  "194": "NavMesh",
 +  "194": "NavMeshObsolete",
-@@ -144 +137,0 @@
+@@ -144 +138 @@
 -  "197": "LightProbes",
-@@ -146,0 +140 @@
-+  "200": "ShaderVariantCollection",
++  "197": "LightProbesLegacy",
 @@ -153,0 +148,2 @@
 +  "215": "ReflectionProbe",
 +  "218": "Terrain",
@@ -139,7 +138,7 @@
 +  "226": "BillboardAsset",
 +  "227": "BillboardRenderer",
 +  "228": "SpeedTreeWindAsset",
-@@ -166,0 +166,21 @@
+@@ -166,0 +166,20 @@
 +  "237": "BaseVideoTexture",
 +  "238": "NavMeshData",
 +  "240": "AudioMixer",
@@ -160,18 +159,17 @@
 +  "273": "AudioMixerGroup",
 +  "280": "NScreenBridge",
 +  "290": "AssetBundleManifest",
-+  "300": "RuntimeInitializeOnLoadManager",
-@@ -196 +216 @@
+@@ -196 +215 @@
 -  "1050": "MonoAssemblyImporter",
 +  "1050": "PluginImporter",
-@@ -199,2 +219,4 @@
+@@ -199,2 +218,4 @@
 -  "1101": "Transition",
 -  "1102": "State",
 +  "1053": "ASTCImporter",
 +  "1054": "KTXImporter",
 +  "1101": "AnimatorStateTransition",
 +  "1102": "AnimatorState",
-@@ -202,2 +224,7 @@
+@@ -202,2 +223,7 @@
 -  "1107": "StateMachine",
 -  "1112": "SubstanceImporter"
 +  "1107": "AnimatorStateMachine",
@@ -179,8 +177,19 @@
 +  "1110": "SpeedTreeImporter",
 +  "1111": "AnimatorTransitionBase",
 +  "1112": "SubstanceImporter",
-+  "1113": "LightmapParameters",
++  "1113": "EnlightenSystemBuildParameters",
 +  "1120": "LightmapSnapshot"
+--- 5.0.0b5
++++ 5.0.0f4
+@@ -138 +137,0 @@
+-  "197": "LightProbesLegacy",
+@@ -140,0 +140 @@
++  "200": "ShaderVariantCollection",
+@@ -185,0 +186 @@
++  "300": "RuntimeInitializeOnLoadManager",
+@@ -228 +229 @@
+-  "1113": "EnlightenSystemBuildParameters",
++  "1113": "LightmapParameters",
 --- 5.0.4f1
 +++ 5.1.0f1
 @@ -186,0 +187,2 @@
@@ -193,7 +202,7 @@
 +  "1120": "LightmapSnapshot",
 +  "1124": "SketchUpImporter"
 --- 5.1.5f1
-+++ 5.2.0f2
++++ 5.2.0f1
 @@ -86 +85,0 @@
 -  "127": "HaloManager",
 @@ -185,0 +185 @@
@@ -219,7 +228,7 @@
 @@ -232 +238 @@
 -  "1120": "LightmapSnapshot",
 +  "1120": "LightingDataAsset",
---- 5.3.8f2
+--- 5.3.8p2
 +++ 5.4.0b22
 @@ -130,0 +131 @@
 +  "187": "Texture2DArray",
@@ -231,26 +240,22 @@
 +  "1125": "BuildReport",
 +  "1126": "PackedAssets"
 --- 5.4.6f3
-+++ 5.5.0f3
-@@ -24 +24 @@
--  "29": "SceneSettings",
-+  "29": "OcclusionCullingSettings",
++++ 5.5.0b1
 @@ -46,0 +47 @@
 +  "70": "CapsuleCollider2D",
 @@ -85 +86 @@
 -  "126": "NavMeshAreas",
 +  "126": "NavMeshProjectSettings",
-@@ -131,0 +133 @@
-+  "188": "CubemapArray",
-@@ -192 +194 @@
+@@ -192 +193 @@
 -  "292": "UnityAdsSettings",
 +  "292": "UnityAdsManager",
-@@ -195,0 +198 @@
+@@ -195,0 +197 @@
 +  "304": "CrashReportManager",
-@@ -197,0 +201,2 @@
+@@ -197,0 +200 @@
 +  "362": "WorldAnchor",
-+  "363": "OcclusionCullingData",
-@@ -243 +248,13 @@
+@@ -213,0 +217 @@
++  "1033": "SceneSet",
+@@ -243 +247,13 @@
 -  "1126": "PackedAssets"
 +  "1126": "PackedAssets",
 +  "100000": "int",
@@ -265,8 +270,21 @@
 +  "100009": "AudioMixerLiveUpdateBool",
 +  "100010": "Polygon2D",
 +  "100011": "void"
---- 5.5.3f1
-+++ 5.5.4f1
+--- 5.5.0b3
++++ 5.5.0b4
+@@ -132,0 +133 @@
++  "188": "CubemapArray",
+--- 5.5.0b5
++++ 5.5.0b6
+@@ -24 +24 @@
+-  "29": "SceneSettings",
++  "29": "OcclusionCullingSettings",
+@@ -201,0 +202 @@
++  "363": "OcclusionCullingData",
+@@ -218 +218,0 @@
+-  "1033": "SceneSet",
+--- 5.5.3p3
++++ 5.5.3p4
 @@ -248,0 +249 @@
 +  "1127": "BuiltAssetBundleInfoSet",
 --- 5.5.6f1
@@ -318,7 +336,7 @@
 @@ -206,0 +206 @@
 +  "329": "VideoClip",
 --- 5.6.1f1
-+++ 5.6.2f1
++++ 5.6.1p1
 @@ -264,0 +265 @@
 +  "668709126": "BuiltAssetBundleInfoSet",
 --- 5.6.7f1
@@ -472,7 +490,7 @@
 @@ -262,0 +264 @@
 +  "641289076": "AudioBuildInfo",
 --- 2018.4.36f1
-+++ 2019.1.0a10
++++ 2019.1.0a7
 @@ -254,0 +255 @@
 +  "76251197": "SerializableManagedRefTestClass",
 @@ -257,0 +259,4 @@
@@ -500,18 +518,26 @@
 +  "1628831178": "TestObjectVectorPairStringBool",
 @@ -284,0 +294 @@
 +  "1803986026": "FakeComponent",
-@@ -288,0 +299,2 @@
-+  "1896753125": "PackageManifest",
-+  "1896753126": "PackageManifestImporter",
-@@ -290,0 +303,3 @@
+@@ -290,0 +301,3 @@
 +  "1977754360": "NativeObjectType",
 +  "1981279845": "TestObjectWithSerializedMapStringBool",
 +  "1995898324": "SerializableManagedHost",
+--- 2019.1.0a9
++++ 2019.1.0a10
+@@ -298,0 +299,2 @@
++  "1896753125": "PackageManifest",
++  "1896753126": "PackageManifestImporter",
 --- 2019.1.0a12
 +++ 2019.1.0a13
 @@ -279,0 +280 @@
 +  "1111377672": "PropertyModificationsTargetTestObject",
---- 2019.1.14f1
+--- 2019.1.15f1
++++ 2019.2.0a4
+@@ -280,0 +281 @@
++  "1114811875": "ReferencesArtifactGenerator",
+@@ -283,0 +285 @@
++  "1223240404": "MultiArtifactTestImporter",
+--- 2019.2.0a4
 +++ 2019.2.0a6
 @@ -259,0 +260 @@
 +  "294290339": "AssemblyDefinitionReferenceImporter",
@@ -521,11 +547,7 @@
 +  "994735392": "VisualEffectSubgraph",
 +  "994735403": "VisualEffectSubgraphOperator",
 +  "994735404": "VisualEffectSubgraphBlock",
-@@ -280,0 +286 @@
-+  "1114811875": "ReferencesArtifactGenerator",
-@@ -283,0 +290 @@
-+  "1223240404": "MultiArtifactTestImporter",
-@@ -309,0 +317 @@
+@@ -311,0 +317 @@
 +  "2059678085": "VisualEffectObject",
 --- 2019.2.0a6
 +++ 2019.2.0a7
@@ -543,7 +565,7 @@
 +  "382020655": "PluginBuildInfo",
 @@ -271,0 +273 @@
 +  "641289076": "AudioBuildInfo",
---- 2019.2.21f1
+--- 2019.2.23f1
 +++ 2019.3.0a2
 @@ -218 +217,0 @@
 -  "1044": "MovieImporter",

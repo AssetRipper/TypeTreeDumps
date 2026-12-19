@@ -703,7 +703,7 @@
 -    Base Component
 +    Base Behaviour
 --- 4.7.2
-+++ 5.0.0f4
++++ 5.0.0b5
 @@ -144,11 +143,0 @@
 -PersistentTypeID 17
 -    Name Pipeline
@@ -793,30 +793,9 @@
 @@ -1531 +1465 @@
 -    Name NavMesh
 +    Name NavMeshObsolete
-@@ -1563,2 +1497,2 @@
--PersistentTypeID 197
+@@ -1564 +1498 @@
 -    Name LightProbes
-+PersistentTypeID 198
-+    Name ParticleSystem
-@@ -1567 +1501 @@
--    Base NamedObject
-+    Base Component
-@@ -1574,2 +1508,2 @@
--PersistentTypeID 198
--    Name ParticleSystem
-+PersistentTypeID 199
-+    Name ParticleSystemRenderer
-@@ -1578 +1512 @@
--    Base Component
-+    Base Renderer
-@@ -1585,2 +1519,2 @@
--PersistentTypeID 199
--    Name ParticleSystemRenderer
-+PersistentTypeID 200
-+    Name ShaderVariantCollection
-@@ -1589 +1523 @@
--    Base Renderer
-+    Base NamedObject
++    Name LightProbesLegacy
 @@ -1672,0 +1607,22 @@
 +PersistentTypeID 215
 +    Name ReflectionProbe
@@ -840,7 +819,15 @@
 +    IsStripped False
 +    IsEditorOnly False
 +
-@@ -1738,0 +1695,33 @@
+@@ -1732 +1688,34 @@
+-    Base Behaviour
++    Base Component
++    DescendantCount 0
++    IsAbstract False
++    IsSealed False
++    IsStripped False
++    IsEditorOnly False
++
 +PersistentTypeID 226
 +    Name BillboardAsset
 +    Namespace 
@@ -868,13 +855,7 @@
 +    Namespace 
 +    Module 
 +    Base NamedObject
-+    DescendantCount 0
-+    IsAbstract False
-+    IsSealed False
-+    IsStripped False
-+    IsEditorOnly False
-+
-@@ -1815,0 +1805,231 @@
+@@ -1815,0 +1805,220 @@
 +PersistentTypeID 237
 +    Name BaseVideoTexture
 +    Namespace 
@@ -1095,21 +1076,10 @@
 +    IsStripped False
 +    IsEditorOnly False
 +
-+PersistentTypeID 300
-+    Name RuntimeInitializeOnLoadManager
-+    Namespace 
-+    Module 
-+    Base GlobalGameManager
-+    DescendantCount 0
-+    IsAbstract False
-+    IsSealed False
-+    IsStripped False
-+    IsEditorOnly False
-+
-@@ -2136 +2356 @@
+@@ -2136 +2345 @@
 -    Name MonoAssemblyImporter
 +    Name PluginImporter
-@@ -2167,0 +2388,22 @@
+@@ -2167,0 +2377,22 @@
 +PersistentTypeID 1053
 +    Name ASTCImporter
 +    Namespace 
@@ -1132,16 +1102,16 @@
 +    IsStripped False
 +    IsEditorOnly False
 +
-@@ -2169 +2411 @@
+@@ -2169 +2400 @@
 -    Name Transition
 +    Name AnimatorStateTransition
-@@ -2172 +2414 @@
+@@ -2172 +2403 @@
 -    Base NamedObject
 +    Base AnimatorTransitionBase
-@@ -2180 +2422 @@
+@@ -2180 +2411 @@
 -    Name State
 +    Name AnimatorState
-@@ -2202 +2444,34 @@
+@@ -2202 +2433,34 @@
 -    Name StateMachine
 +    Name AnimatorStateMachine
 +    Namespace 
@@ -1177,15 +1147,9 @@
 +
 +PersistentTypeID 1111
 +    Name AnimatorTransitionBase
-@@ -2216,0 +2492,22 @@
-+    DescendantCount 0
-+    IsAbstract False
-+    IsSealed False
-+    IsStripped False
-+    IsEditorOnly False
-+
+@@ -2222,0 +2487,22 @@
 +PersistentTypeID 1113
-+    Name LightmapParameters
++    Name EnlightenSystemBuildParameters
 +    Namespace 
 +    Module 
 +    Base NamedObject
@@ -1200,6 +1164,56 @@
 +    Namespace 
 +    Module 
 +    Base NamedObject
++    DescendantCount 0
++    IsAbstract False
++    IsSealed False
++    IsStripped False
++    IsEditorOnly False
++
+--- 5.0.0b5
++++ 5.0.0f4
+@@ -1497,2 +1497,2 @@
+-PersistentTypeID 197
+-    Name LightProbesLegacy
++PersistentTypeID 198
++    Name ParticleSystem
+@@ -1501 +1501 @@
+-    Base NamedObject
++    Base Component
+@@ -1508,2 +1508,2 @@
+-PersistentTypeID 198
+-    Name ParticleSystem
++PersistentTypeID 199
++    Name ParticleSystemRenderer
+@@ -1512 +1512 @@
+-    Base Component
++    Base Renderer
+@@ -1519,2 +1519,2 @@
+-PersistentTypeID 199
+-    Name ParticleSystemRenderer
++PersistentTypeID 200
++    Name ShaderVariantCollection
+@@ -1523 +1523 @@
+-    Base Renderer
++    Base NamedObject
+@@ -1688 +1688 @@
+-    Base Component
++    Base Behaviour
+@@ -2024,0 +2025,11 @@
++PersistentTypeID 300
++    Name RuntimeInitializeOnLoadManager
++    Namespace 
++    Module 
++    Base GlobalGameManager
++    DescendantCount 0
++    IsAbstract False
++    IsSealed False
++    IsStripped False
++    IsEditorOnly False
++
+@@ -2488 +2499 @@
+-    Name EnlightenSystemBuildParameters
++    Name LightmapParameters
 --- 5.0.4f1
 +++ 5.1.0f1
 @@ -2035,0 +2036,22 @@
@@ -1250,7 +1264,7 @@
 +    Module 
 +    Base ModelImporter
 --- 5.1.5f1
-+++ 5.2.0f2
++++ 5.2.0f1
 @@ -687 +687 @@
 -    Base Behaviour
 +    Base DirectorPlayer
@@ -1278,25 +1292,26 @@
 +    IsStripped False
 +    IsEditorOnly False
 +
-@@ -2047,2 +2047,2 @@
+@@ -2047,2 +2047,13 @@
 -PersistentTypeID 302
 -    Name CloudServiceHandlerBehaviour
 +PersistentTypeID 303
 +    Name UnityAnalyticsManager
-@@ -2051 +2051 @@
--    Base Behaviour
++    Namespace 
++    Module 
 +    Base GlobalGameManager
-@@ -2053,0 +2054,11 @@
++    DescendantCount 0
++    IsAbstract False
 +    IsSealed False
 +    IsStripped False
 +    IsEditorOnly False
 +
 +PersistentTypeID 320
 +    Name DirectorPlayer
-+    Namespace 
-+    Module 
-+    Base Behaviour
-+    DescendantCount 0
+--- 5.2.0f1
++++ 5.2.0f2
+@@ -2064 +2064 @@
+-    IsAbstract False
 +    IsAbstract True
 --- 5.2.5f1
 +++ 5.3.0f1
@@ -1395,7 +1410,7 @@
 @@ -2532 +2598 @@
 -    Name LightmapSnapshot
 +    Name LightingDataAsset
---- 5.3.8f2
+--- 5.3.8p2
 +++ 5.4.0b22
 @@ -6 +6 @@
 -    DescendantCount 0
@@ -2307,10 +2322,10 @@
 +    Base Object
 +    DescendantCount 1
 --- 5.4.6f3
-+++ 5.5.0f3
++++ 5.5.0b1
 @@ -6 +6 @@
 -    DescendantCount 242
-+    DescendantCount 247
++    DescendantCount 246
 @@ -25 +25 @@
 -    Namespace 
 +    Namespace Unity
@@ -2328,13 +2343,7 @@
 +    DescendantCount 31
 @@ -149 +149 @@
 -    DescendantCount 197
-+    DescendantCount 201
-@@ -226 +226 @@
--    DescendantCount 11
-+    DescendantCount 12
-@@ -244 +244 @@
--    Name SceneSettings
-+    Name OcclusionCullingSettings
++    DescendantCount 200
 @@ -324 +324 @@
 -    Base TextAsset
 +    Base NamedObject
@@ -2376,7 +2385,7 @@
 +    Namespace TextRendering
 @@ -952 +963 @@
 -    DescendantCount 89
-+    DescendantCount 91
++    DescendantCount 90
 @@ -971 +982 @@
 -    Namespace 
 +    Namespace TextRenderingPrivate
@@ -2395,34 +2404,22 @@
 @@ -1378 +1389 @@
 -    Namespace 
 +    Namespace Unity
-@@ -1430,0 +1442,11 @@
-+PersistentTypeID 188
-+    Name CubemapArray
-+    Namespace 
-+    Module 
-+    Base Texture
-+    DescendantCount 1
-+    IsAbstract False
-+    IsSealed False
-+    IsStripped False
-+    IsEditorOnly False
-+
-@@ -1642 +1664 @@
+@@ -1642 +1653 @@
 -    Namespace 
 +    Namespace UI
-@@ -1653 +1675 @@
+@@ -1653 +1664 @@
 -    Namespace 
 +    Namespace UI
-@@ -1664 +1686 @@
+@@ -1664 +1675 @@
 -    Namespace 
 +    Namespace UI
-@@ -1675 +1697 @@
+@@ -1675 +1686 @@
 -    Namespace 
 +    Namespace UI
-@@ -2092 +2114 @@
+@@ -2092 +2103 @@
 -    Name UnityAdsSettings
 +    Name UnityAdsManager
-@@ -2134,0 +2157,11 @@
+@@ -2134,0 +2146,11 @@
 +PersistentTypeID 304
 +    Name CrashReportManager
 +    Namespace 
@@ -2434,7 +2431,7 @@
 +    IsStripped False
 +    IsEditorOnly False
 +
-@@ -2156,0 +2190,22 @@
+@@ -2156,0 +2179,11 @@
 +PersistentTypeID 362
 +    Name WorldAnchor
 +    Namespace 
@@ -2446,8 +2443,9 @@
 +    IsStripped False
 +    IsEditorOnly False
 +
-+PersistentTypeID 363
-+    Name OcclusionCullingData
+@@ -2332,0 +2366,11 @@
++PersistentTypeID 1033
++    Name SceneSet
 +    Namespace 
 +    Module 
 +    Base NamedObject
@@ -2457,19 +2455,13 @@
 +    IsStripped False
 +    IsEditorOnly False
 +
-@@ -2643 +2698 @@
+@@ -2643 +2687 @@
 -    Namespace 
 +    Namespace BuildReporting
-@@ -2654 +2709 @@
+@@ -2654 +2698 @@
 -    Namespace 
 +    Namespace BuildReporting
-@@ -2656,0 +2712,132 @@
-+    DescendantCount 1
-+    IsAbstract False
-+    IsSealed False
-+    IsStripped False
-+    IsEditorOnly False
-+
+@@ -2662,0 +2707,132 @@
 +PersistentTypeID 100000
 +    Name int
 +    Namespace 
@@ -2596,8 +2588,69 @@
 +    Namespace 
 +    Module 
 +    Base 
---- 5.5.3f1
-+++ 5.5.4f1
++    DescendantCount 1
++    IsAbstract False
++    IsSealed False
++    IsStripped False
++    IsEditorOnly False
++
+--- 5.5.0b3
++++ 5.5.0b4
+@@ -6 +6 @@
+-    DescendantCount 246
++    DescendantCount 247
+@@ -149 +149 @@
+-    DescendantCount 200
++    DescendantCount 201
+@@ -226 +226 @@
+-    DescendantCount 11
++    DescendantCount 12
+@@ -963 +963 @@
+-    DescendantCount 90
++    DescendantCount 91
+@@ -1432,0 +1433,11 @@
++    Namespace 
++    Module 
++    Base Texture
++    DescendantCount 1
++    IsAbstract False
++    IsSealed False
++    IsStripped False
++    IsEditorOnly False
++
++PersistentTypeID 188
++    Name CubemapArray
+--- 5.5.0b5
++++ 5.5.0b6
+@@ -244 +244 @@
+-    Name SceneSettings
++    Name OcclusionCullingSettings
+@@ -2200,0 +2201,11 @@
++PersistentTypeID 363
++    Name OcclusionCullingData
++    Namespace 
++    Module 
++    Base NamedObject
++    DescendantCount 1
++    IsAbstract False
++    IsSealed False
++    IsStripped False
++    IsEditorOnly False
++
+@@ -2371,11 +2381,0 @@
+-    DescendantCount 1
+-    IsAbstract False
+-    IsSealed False
+-    IsStripped False
+-    IsEditorOnly False
+-
+-PersistentTypeID 1033
+-    Name SceneSet
+-    Namespace 
+-    Module 
+-    Base NamedObject
+--- 5.5.3p3
++++ 5.5.3p4
 @@ -6 +6 @@
 -    DescendantCount 247
 +    DescendantCount 248
@@ -2878,22 +2931,22 @@
 -    Base Behaviour
 +    Base NamedObject
 --- 5.6.1f1
-+++ 5.6.2f1
++++ 5.6.1p1
 @@ -6 +6 @@
 -    DescendantCount 252
 +    DescendantCount 253
-@@ -2887,0 +2888,11 @@
+@@ -2893,0 +2894,11 @@
++PersistentTypeID 668709126
++    Name BuiltAssetBundleInfoSet
++    Namespace BuildReporting
++    Module 
++    Base Object
 +    DescendantCount 1
 +    IsAbstract False
 +    IsSealed False
 +    IsStripped False
 +    IsEditorOnly False
 +
-+PersistentTypeID 668709126
-+    Name BuiltAssetBundleInfoSet
-+    Namespace BuildReporting
-+    Module 
-+    Base Object
 --- 5.6.7f1
 +++ 2017.1.0b1
 @@ -6 +6 @@
@@ -5101,31 +5154,22 @@
 -    IsEditorOnly False
 +    IsEditorOnly True
 --- 2018.4.36f1
-+++ 2019.1.0a10
++++ 2019.1.0a7
 @@ -6 +6 @@
 -    DescendantCount 284
-+    DescendantCount 299
++    DescendantCount 297
 @@ -28 +28 @@
 -    DescendantCount 122
 +    DescendantCount 124
 @@ -127 +127 @@
 -    DescendantCount 235
-+    DescendantCount 239
++    DescendantCount 237
 @@ -182 +182 @@
 -    DescendantCount 12
 +    DescendantCount 13
-@@ -303 +303 @@
--    DescendantCount 4
-+    DescendantCount 5
 @@ -820 +820 @@
 -    DescendantCount 1
 +    DescendantCount 2
-@@ -919 +919 @@
--    DescendantCount 111
-+    DescendantCount 113
-@@ -2173 +2173 @@
--    DescendantCount 26
-+    DescendantCount 27
 @@ -2507 +2507 @@
 -    IsEditorOnly True
 +    IsEditorOnly False
@@ -5157,7 +5201,7 @@
 @@ -2826 +2837 @@
 -    IsEditorOnly True
 +    IsEditorOnly False
-@@ -2828,4 +2839,15 @@
+@@ -2828,4 +2839,4 @@
 -PersistentTypeID 382020655
 -    Name PluginBuildInfo
 -    Namespace BuildReporting
@@ -5166,18 +5210,18 @@
 +    Name SiblingDerived
 +    Namespace ObjectProduceTestTypes
 +    Module Core
-+    Base Object
-+    DescendantCount 1
-+    IsAbstract False
-+    IsSealed False
-+    IsStripped False
+@@ -2836,0 +2848,33 @@
 +    IsEditorOnly False
 +
 +PersistentTypeID 342846651
 +    Name TestObjectWithSerializedMapStringNonAlignedStruct
 +    Namespace 
 +    Module Core
-@@ -2836,0 +2859,22 @@
++    Base Object
++    DescendantCount 1
++    IsAbstract False
++    IsSealed False
++    IsStripped False
 +    IsEditorOnly False
 +
 +PersistentTypeID 367388927
@@ -5304,30 +5348,7 @@
 +    IsStripped False
 +    IsEditorOnly False
 +
-@@ -3157,0 +3268,22 @@
-+PersistentTypeID 1896753125
-+    Name PackageManifest
-+    Namespace 
-+    Module Editor
-+    Base TextAsset
-+    DescendantCount 1
-+    IsAbstract False
-+    IsSealed True
-+    IsStripped False
-+    IsEditorOnly True
-+
-+PersistentTypeID 1896753126
-+    Name PackageManifestImporter
-+    Namespace 
-+    Module Editor
-+    Base AssetImporter
-+    DescendantCount 1
-+    IsAbstract False
-+    IsSealed True
-+    IsStripped False
-+    IsEditorOnly True
-+
-@@ -3179,0 +3312,33 @@
+@@ -3179,0 +3290,33 @@
 +PersistentTypeID 1977754360
 +    Name NativeObjectType
 +    Namespace 
@@ -5361,12 +5382,52 @@
 +    IsStripped False
 +    IsEditorOnly False
 +
-@@ -3211 +3376 @@
+@@ -3211 +3354 @@
 -    IsEditorOnly True
 +    IsEditorOnly False
-@@ -3244 +3409 @@
+@@ -3244 +3387 @@
 -    IsEditorOnly True
 +    IsEditorOnly False
+--- 2019.1.0a9
++++ 2019.1.0a10
+@@ -6 +6 @@
+-    DescendantCount 297
++    DescendantCount 299
+@@ -127 +127 @@
+-    DescendantCount 237
++    DescendantCount 239
+@@ -303 +303 @@
+-    DescendantCount 4
++    DescendantCount 5
+@@ -919 +919 @@
+-    DescendantCount 111
++    DescendantCount 113
+@@ -2173 +2173 @@
+-    DescendantCount 26
++    DescendantCount 27
+@@ -3267,0 +3268,22 @@
++PersistentTypeID 1896753125
++    Name PackageManifest
++    Namespace 
++    Module Editor
++    Base TextAsset
++    DescendantCount 1
++    IsAbstract False
++    IsSealed True
++    IsStripped False
++    IsEditorOnly True
++
++PersistentTypeID 1896753126
++    Name PackageManifestImporter
++    Namespace 
++    Module Editor
++    Base AssetImporter
++    DescendantCount 1
++    IsAbstract False
++    IsSealed True
++    IsStripped False
++    IsEditorOnly True
++
 --- 2019.1.0a12
 +++ 2019.1.0a13
 @@ -6 +6 @@
@@ -5392,22 +5453,60 @@
 @@ -2771 +2771 @@
 -    IsEditorOnly False
 +    IsEditorOnly True
---- 2019.1.14f1
-+++ 2019.2.0a6
+--- 2019.1.15f1
++++ 2019.2.0a4
 @@ -6 +6 @@
 -    DescendantCount 300
-+    DescendantCount 308
++    DescendantCount 302
 @@ -127 +127 @@
 -    DescendantCount 239
++    DescendantCount 241
+@@ -919 +919 @@
+-    DescendantCount 113
++    DescendantCount 115
+@@ -2173 +2173 @@
+-    DescendantCount 27
++    DescendantCount 29
+@@ -3069,0 +3070,11 @@
++PersistentTypeID 1114811875
++    Name ReferencesArtifactGenerator
++    Namespace 
++    Module Editor
++    Base AssetImporter
++    DescendantCount 1
++    IsAbstract False
++    IsSealed False
++    IsStripped False
++    IsEditorOnly True
++
+@@ -3101,0 +3113,11 @@
++
++PersistentTypeID 1223240404
++    Name MultiArtifactTestImporter
++    Namespace 
++    Module Editor
++    Base AssetImporter
++    DescendantCount 1
++    IsAbstract False
++    IsSealed False
++    IsStripped False
++    IsEditorOnly True
+--- 2019.2.0a4
++++ 2019.2.0a6
+@@ -6 +6 @@
+-    DescendantCount 302
++    DescendantCount 308
+@@ -127 +127 @@
+-    DescendantCount 241
 +    DescendantCount 247
 @@ -303 +303 @@
 -    DescendantCount 5
 +    DescendantCount 6
 @@ -919 +919 @@
--    DescendantCount 113
+-    DescendantCount 115
 +    DescendantCount 121
 @@ -2173 +2173 @@
--    DescendantCount 27
+-    DescendantCount 29
 +    DescendantCount 30
 @@ -2838,0 +2839,11 @@
 +PersistentTypeID 294290339
@@ -5467,37 +5566,10 @@
 +    IsStripped False
 +    IsEditorOnly False
 +
-@@ -3069,0 +3125,11 @@
-+PersistentTypeID 1114811875
-+    Name ReferencesArtifactGenerator
-+    Namespace 
-+    Module Editor
-+    Base AssetImporter
-+    DescendantCount 1
-+    IsAbstract False
-+    IsSealed False
-+    IsStripped False
-+    IsEditorOnly True
-+
-@@ -3102,0 +3169,11 @@
-+PersistentTypeID 1223240404
-+    Name MultiArtifactTestImporter
-+    Namespace 
-+    Module Editor
-+    Base AssetImporter
-+    DescendantCount 1
-+    IsAbstract False
-+    IsSealed False
-+    IsStripped False
-+    IsEditorOnly True
-+
-@@ -3360 +3437 @@
+@@ -3382 +3437 @@
 -    Base NamedObject
 +    Base VisualEffectObject
-@@ -3385,0 +3463,11 @@
-+    IsStripped False
-+    IsEditorOnly False
-+
+@@ -3410,0 +3466,11 @@
 +PersistentTypeID 2059678085
 +    Name VisualEffectObject
 +    Namespace 
@@ -5506,6 +5578,9 @@
 +    DescendantCount 5
 +    IsAbstract True
 +    IsSealed False
++    IsStripped False
++    IsEditorOnly False
++
 --- 2019.2.0a6
 +++ 2019.2.0a7
 @@ -6 +6 @@
@@ -5595,7 +5670,7 @@
 @@ -3541 +3541 @@
 -    IsEditorOnly False
 +    IsEditorOnly True
---- 2019.2.21f1
+--- 2019.2.23f1
 +++ 2019.3.0a2
 @@ -6 +6 @@
 -    DescendantCount 310
