@@ -949,3 +949,19 @@
 +++ 6000.7.0a3
 @@ -97 +96,0 @@
 -  "152": "MovieTexture",
+--- 6000.7.0a3
++++ 6000.7.0a4
+@@ -116,3 +115,0 @@
+-  "184": "SubstanceArchive",
+-  "185": "ProceduralMaterial",
+-  "186": "ProceduralTexture",
+@@ -225 +221,0 @@
+-  "1112": "SubstanceImporter",
+@@ -295,3 +290,0 @@
+-  "1096314112": "BlockShaderSyntaxTree",
+-  "1096314113": "BlockShaderContainer",
+-  "1096314114": "BlockShaderErrors",
+@@ -300 +292,0 @@
+-  "1149764431": "BlockShaderSourceArtifact",
+@@ -345 +336,0 @@
+-  "2097406814": "BlockShaderImporter",

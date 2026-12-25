@@ -8186,3 +8186,127 @@
 -    Base Texture
 -    DescendantCount 1
 -    IsAbstract True
+--- 6000.7.0a3
++++ 6000.7.0a4
+@@ -6 +6 @@
+-    DescendantCount 333
++    DescendantCount 324
+@@ -127 +127 @@
+-    DescendantCount 273
++    DescendantCount 265
+@@ -160 +160 @@
+-    DescendantCount 2
++    DescendantCount 1
+@@ -193 +193 @@
+-    DescendantCount 13
++    DescendantCount 12
+@@ -897 +897 @@
+-    DescendantCount 149
++    DescendantCount 141
+@@ -1255,33 +1254,0 @@
+-PersistentTypeID 184
+-    Name SubstanceArchive
+-    Namespace 
+-    Module Substance
+-    Base NamedObject
+-    DescendantCount 1
+-    IsAbstract False
+-    IsSealed False
+-    IsStripped False
+-    IsEditorOnly False
+-
+-PersistentTypeID 185
+-    Name ProceduralMaterial
+-    Namespace 
+-    Module Substance
+-    Base Material
+-    DescendantCount 1
+-    IsAbstract False
+-    IsSealed False
+-    IsStripped False
+-    IsEditorOnly False
+-
+-PersistentTypeID 186
+-    Name ProceduralTexture
+-    Namespace 
+-    Module Substance
+-    Base Texture
+-    DescendantCount 1
+-    IsAbstract False
+-    IsSealed False
+-    IsStripped False
+-    IsEditorOnly False
+-
+@@ -2107 +2074 @@
+-    DescendantCount 39
++    DescendantCount 37
+@@ -2454,11 +2420,0 @@
+-PersistentTypeID 1112
+-    Name SubstanceImporter
+-    Namespace 
+-    Module SubstanceEditor
+-    Base AssetImporter
+-    DescendantCount 1
+-    IsAbstract False
+-    IsSealed False
+-    IsStripped False
+-    IsEditorOnly True
+-
+@@ -3224,33 +3179,0 @@
+-PersistentTypeID 1096314112
+-    Name BlockShaderSyntaxTree
+-    Namespace ShaderFoundry
+-    Module ShaderFoundry
+-    Base NamedObject
+-    DescendantCount 1
+-    IsAbstract False
+-    IsSealed False
+-    IsStripped False
+-    IsEditorOnly False
+-
+-PersistentTypeID 1096314113
+-    Name BlockShaderContainer
+-    Namespace ShaderFoundry
+-    Module ShaderFoundry
+-    Base NamedObject
+-    DescendantCount 1
+-    IsAbstract False
+-    IsSealed False
+-    IsStripped False
+-    IsEditorOnly False
+-
+-PersistentTypeID 1096314114
+-    Name BlockShaderErrors
+-    Namespace ShaderFoundry
+-    Module ShaderFoundry
+-    Base NamedObject
+-    DescendantCount 1
+-    IsAbstract False
+-    IsSealed False
+-    IsStripped False
+-    IsEditorOnly False
+-
+@@ -3279,11 +3201,0 @@
+-PersistentTypeID 1149764431
+-    Name BlockShaderSourceArtifact
+-    Namespace ShaderFoundry
+-    Module ShaderFoundry
+-    Base Object
+-    DescendantCount 1
+-    IsAbstract False
+-    IsSealed False
+-    IsStripped False
+-    IsEditorOnly False
+-
+@@ -3767,11 +3678,0 @@
+-    Base AssetImporter
+-    DescendantCount 1
+-    IsAbstract False
+-    IsSealed False
+-    IsStripped False
+-    IsEditorOnly True
+-
+-PersistentTypeID 2097406814
+-    Name BlockShaderImporter
+-    Namespace ShaderFoundry
+-    Module ShaderFoundry
